@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Product,Region,Sales
+ord-0001,2025-02-12,Headphones,,"₹12,000"
+ord-0002,2025-07-25,Speaker,,4500.50
+ord-0003,2025-08-27,Speaker,south ,"12,000"
+ord-0004,2025/02/14,Tablet,West,"12,000"
+ord-0005,2025-04-21,Printer,north, 12000 
+ord-0006,2025-12-16,Speaker,,N/A
+ord-0007,2025-11-26,Mouse,EAST,N/A
+ord-0008,not available,Printer,,N/A
+ord-0009,2025-08-10,Headphones,East,"₹12,000"
+ord-0010,2025-07-16,Tablet,,N/A
+ord-0011,2025-04-20,keyboard ,North,N/A
+ord-0012,2025-01-05,Printer,EAST,"₹12,000"
+ ORD-0013 ,2025-10-03,head phones,north,N/A
+ord-0014,2025-08-12,Smartwatch,,unknown
+ord-0015,2025-09-26,Tablet, NORTH ,0
+ord-0016,,Monitor,West,0
+ord-0017,2025-04-14,  TABLET ,West,
+ord-0018,2025-01-31,Smartwatch, NORTH ,N/A
+ord-0019,2025-06-06,head phones, WEST ,0
+ord-0020,Jan 5 2025,Smartphone,EAST,12000
+ord-0021,2025-01-05,Monitor, west ,"₹12,000"
+ord-0022,2025-01-10,Smartwatch,North,N/A
+ord-0023,2025-06-03,head phones,East,
+ord-0024,05/01/2025,Smartwatch,,"12,000"
+ord-0025,2025-05-06,,EAST,0
+ ORD-0026 ,2025-04-18,Printer,,unknown
+ord-0027,2025-09-27,Mouse,south ,"₹12,000"
+ord-0028,2025-01-05,smart phone,north,0
+ord-0029,2025-11-04,Smartwatch, NORTH , 12000 
+ord-0030,2025-08-21,Smartwatch,East,4500.50
+ord-0031,2025-11-19,Monitor,West,N/A
+ord-0032,,head phones,South,unknown
+ord-0033,2025-11-04,Headphones,,12000
+ord-0034,2025-12-22,  PRINTER ,north,"₹12,000"
+ord-0035,2025-04-13,,EAST,
+ord-0036,not available,, west , 12000 
+ord-0037,2025-05-14,Mouse,south , 12000 
+ord-0038,2025-04-26,Smartphone,NORTH,N/A
+ ORD-0039 ,2025-08-16,head phones, NORTH ,
+ord-0040,2025-01-05,smart phone, west ,0
+ord-0041,2025-02-23,Monitor, west ,unknown
+ord-0042,2025-03-01,,East,unknown
+ord-0043,2025-06-11,Speaker,north,unknown
+ord-0044,not available,laptop,East,"₹12,000"
+ord-0045,2025-12-20,head phones,North,N/A
+ord-0046,2025-10-22,head phones,, 12000 
+ord-0047,2025-04-11,Headphones, NORTH ,
+ord-0048,05/01/2025,Laptop,EAST,"12,000"
+ord-0049,2025-12-25,Tablet,north,N/A
+ord-0050,2025-08-17,Monitor,East,N/A
+ord-0051,2025-06-19,  SMARTWATCH ,north,N/A
+ ORD-0052 ,2025/02/14,keyboard , NORTH ,unknown
+ord-0053,2025-04-18,head phones, west ,unknown
+ord-0054,2025-09-28,Headphones,north,0
+ord-0055,2025-03-16,Speaker,West,
+ord-0056,,Laptop,North,0
+ord-0057,2025-07-08,head phones,EAST, 12000 
+ord-0058,2025-03-17,head phones, NORTH ,"₹12,000"
+ord-0059,2025-02-22,Speaker, NORTH ,4500.50
+ord-0060,, LAPTOP ,north,unknown
+ord-0061,2025-05-07,Printer, west ,
+ord-0062,2025-08-29,laptop,West, 12000 
+ord-0063,2025-02-25, LAPTOP , west ,4500.50
+ord-0064,05/01/2025, LAPTOP ,South,0
+ ORD-0065 ,2025-12-14,Tablet,Central,N/A
+ord-0066,2025-10-28,Keyboard, west ,
+ord-0067,2025-09-22,Monitor,,unknown
+ord-0068,,   LAPTOP  ,, 12000 
+ord-0069,2025-07-11,keyboard ,South,0
+ord-0070,2025-09-16,head phones,East,0
+ord-0071,2025-05-28, LAPTOP ,, 12000 
+ord-0072,,Speaker,West,unknown
+ord-0073,2025-07-01,Headphones,EAST,"₹12,000"
+ord-0074,2025-12-03,Tablet,Central,4500.50
+ord-0075,2025-08-25,Smartphone, west ,N/A
+ord-0076,2025-01-05,Smartphone,SOUTH ,"12,000"
+ord-0077,2025-11-05,keyboard ,North,
+ ORD-0078 ,2025-01-23,Keyboard,EAST,N/A
+ord-0079,2025-07-18,Tablet,South,unknown
+ord-0080,2025/02/14,Printer,Central,"₹12,000"
+ord-0081,2025-12-27,Monitor, west ,unknown
+ord-0082,2025-05-10,keyboard ,EAST,unknown
+ord-0083,2025-10-09,Headphones,south , 12000 
+ord-0084,,Monitor,West,N/A
+ord-0085,2025-03-20,  HEADPHONES ,, 12000 
+ord-0086,2025-06-12,Speaker,, 12000 
+ord-0087,2025-09-07,Smartwatch,Central,"12,000"
+ord-0088,05/01/2025,Printer,EAST,4500.50
+ord-0089,2025-10-25,,South, 12000 
+ord-0090,2025-09-24,Speaker,,"12,000"
+ ORD-0091 ,2025-07-23,laptop, NORTH ,"₹12,000"
+ord-0092,2025/02/14,Smartwatch,West,"12,000"
+ord-0093,2025-10-12,laptop,, 12000 
+ord-0094,2025-10-05,Tablet,,
+ord-0095,2025-09-05,Laptop,NORTH,N/A
+ord-0096,05/01/2025,,,0
+ord-0097,2025-07-20,Keyboard,,"12,000"
+ord-0098,2025-08-16,Printer,Central,0
+ord-0099,2025-04-22,head phones,, 12000 
+ord-0100,05/01/2025,Printer,,
+ord-0101,2025-08-04,Smartphone,north,unknown
+ord-0102,2025-08-27,  SPEAKER ,West,0
+ord-0103,2025-10-04,Smartphone,north,12000
+ ORD-0104 ,,Mouse,North,12000
+ord-0105,2025-02-04,, NORTH ,4500.50
+ord-0106,2025-03-29,Printer,north,N/A
+ord-0107,2025-11-07,Mouse,,unknown
+ord-0108,2025-01-05,Printer,north,12000
+ord-0109,2025-10-22,Smartphone,EAST,
+ord-0110,2025-01-24,Printer,North,unknown
+ord-0111,2025-12-14,Smartphone,EAST,0
+ord-0112,14-03-2025,Smartwatch, NORTH , 12000 
+ord-0113,2025-02-28,head phones,North,4500.50
+ord-0114,2025-01-07,laptop,EAST,
+ord-0115,2025-05-23,smart phone,north,
+ord-0116,,Mouse, west ,"₹12,000"
+ ORD-0117 ,2025-12-10,Keyboard,,12000
+ord-0118,2025-05-30,Mouse,West,unknown
+ord-0119,2025-05-09,   LAPTOP  ,North,"₹12,000"
+ord-0120,, LAPTOP ,south ,0
+ord-0121,2025-11-18,laptop,EAST, 12000 
+ord-0122,2025-06-29,Printer,East,
+ord-0123,2025-12-05,Printer, west ,
+ord-0124,not available,Printer,EAST,unknown
+ord-0125,2025-12-07,Smartphone,West, 12000 
+ord-0126,2025-06-21,Mouse,North,4500.50
+ord-0127,2025-03-04,keyboard ,EAST,N/A
+ord-0128,2025/02/14,,EAST,12000
+ord-0129,2025-07-08,Mouse,East,
+ ORD-0130 ,2025-11-13,Mouse,south ,"12,000"
+ord-0131,2025-06-20,laptop,North,"12,000"
+ord-0132,not available,Keyboard,,"12,000"
+ord-0133,2025-12-19,,SOUTH ,4500.50
+ord-0134,2025-10-13,Smartwatch,,0
+ord-0135,2025-07-16,head phones,West,"12,000"
+ord-0136,,  HEADPHONES ,Central,
+ord-0137,2025-11-19,Monitor, west ,"12,000"
+ord-0138,2025-09-19,,West,unknown
+ord-0139,2025-06-12,smart phone,North,4500.50
+ord-0140,05/01/2025,keyboard ,Central,"₹12,000"
+ord-0141,2025-05-31,Headphones,south ,0
+ord-0142,2025-11-29,laptop,north,0
+ ORD-0143 ,2025-04-13,laptop,south ,4500.50
+ord-0144,Jan 5 2025,Laptop,, 12000 
+ord-0145,2025-11-21,Smartwatch,,N/A
+ord-0146,2025-11-01,Keyboard, west ,"₹12,000"
+ord-0147,2025-03-09,Headphones, west ,4500.50
+ord-0148,Jan 5 2025,Tablet,, 12000 
+ord-0149,2025-08-31,Speaker, NORTH , 12000 
+ord-0150,2025-12-30,Smartwatch,,4500.50
+ord-0151,2025-11-09,Mouse,,"₹12,000"
+ord-0152,05/01/2025,Speaker,CENTRAL,12000
+ord-0153,2025-04-17,  TABLET ,Central,0
+ord-0154,2025-09-16,Tablet, NORTH ,
+ord-0155,2025-08-15,smart phone,EAST, 12000 
+ ORD-0156 ,Jan 5 2025,laptop,north,0
+ord-0157,2025-07-18,, NORTH ,unknown
+ord-0158,2025-11-24,Smartwatch,,
+ord-0159,2025-02-04,Laptop,,0
+ord-0160,05/01/2025,Headphones,,12000
+ord-0161,2025-06-16,Laptop,North,4500.50
+ord-0162,2025-05-01,Smartphone,West,N/A
+ord-0163,2025-08-11,smart phone, NORTH ,
+ord-0164,2025/02/14,Smartphone,south ,12000
+ord-0165,2025-01-23,Keyboard,south ,unknown
+ord-0166,2025-11-09,Smartwatch,,
+ord-0167,2025-03-06,Smartwatch,East,
+ord-0168,not available,Mouse, NORTH ,0
+ ORD-0169 ,2025-09-19,Keyboard,South,N/A
+ord-0170,2025-08-29,   LAPTOP  ,north,N/A
+ord-0171,2025-12-23, LAPTOP ,EAST,unknown
+ord-0172,Jan 5 2025,,South,
+ord-0173,2025-04-01,Smartwatch,East,
+ord-0174,2025-03-20,Tablet,North, 12000 
+ord-0175,2025-04-26,,, 12000 
+ord-0176,,Tablet,West,"12,000"
+ord-0177,2025-02-22,smart phone,south ,N/A
+ord-0178,2025-05-21,Monitor,,0
+ord-0179,2025-03-19,laptop,Central,4500.50
+ord-0180,05/01/2025,Tablet,, 12000 
+ord-0181,2025-01-04,Laptop,South,0
+ ORD-0182 ,2025-02-02,Mouse, west ,
+ord-0183,2025-05-26,Monitor,EAST,12000
+ord-0184,not available,laptop,EAST,0
+ord-0185,2025-10-02,Keyboard, west ,
+ord-0186,2025-09-24,Smartphone,East,"₹12,000"
+ord-0187,2025-09-24,   LAPTOP  ,Central,"₹12,000"
+ord-0188,,smart phone, NORTH ,12000
+ord-0189,2025-03-31,Monitor,,
+ord-0190,2025-06-12,laptop,SOUTH,0
+ord-0191,2025-03-18,Headphones, west ,unknown
+ord-0192,,Laptop,West,
+ord-0193,2025-02-12,laptop,Central,4500.50
+ord-0194,2025-03-20,Printer,East,unknown
+ ORD-0195 ,2025-09-22,keyboard , west ,
+ord-0196,2025/02/14,Laptop,EAST,"₹12,000"
+ord-0197,2025-03-04,Laptop, NORTH ,"₹12,000"
+ord-0198,2025-08-16,laptop,north,
+ord-0199,2025-09-11,,,
+ord-0200,05/01/2025,Speaker,South,
+ord-0201,2025-09-14,Smartwatch,South,0
+ord-0202,2025-07-16,laptop, west ,
+ord-0203,2025-09-04,Monitor,south , 12000 
+ord-0204,05/01/2025,  PRINTER ,North,"12,000"
+ord-0205,2025-03-03,laptop,East, 12000 
+ord-0206,2025-02-07,Laptop,EAST,"₹12,000"
+ord-0207,2025-06-01,Printer,East, 12000 
+ ORD-0208 ,Jan 5 2025,laptop, west ,unknown
+ord-0209,2025-03-24,Smartwatch,N/A,N/A
+ord-0210,2025-01-23,Laptop,,12000
+ord-0211,2025-07-28,head phones, west ,
+ord-0212,2025-01-05,,south ,"12,000"
+ord-0213,2025-07-24,Keyboard, west ,unknown
+ord-0214,2025-10-26,keyboard ,,0
+ord-0215,2025-09-03,Speaker,EAST,
+ord-0216,,Tablet,East,"₹12,000"
+ord-0217,2025-07-23,Printer,North,
+ord-0218,2025-09-12,Speaker,,N/A
+ord-0219,2025-01-04,Laptop,South,4500.50
+ord-0220,,Speaker,Central,"12,000"
+ ORD-0221 ,2025-06-16,  SMARTWATCH ,,0
+ord-0222,2025-06-18,,,4500.50
+ord-0223,2025-10-08, LAPTOP , west ,0
+ord-0224,Jan 5 2025,smart phone,West,"12,000"
+ord-0225,2025-05-15,Keyboard,South,"₹12,000"
+ord-0226,2025-06-06,smart phone, NORTH ,12000
+ord-0227,2025-08-09,Keyboard,East,"₹12,000"
+ord-0228,05/01/2025,Laptop, NORTH , 12000 
+ord-0229,2025-02-02,,West,N/A
+ord-0230,2025-11-16,Smartphone, NORTH , 12000 
+ord-0231,2025-06-21,Speaker,Central,
+ord-0232,not available,Smartwatch,EAST, 12000 
+ord-0233,2025-12-02,Printer,,4500.50
+ ORD-0234 ,2025-06-05,smart phone,East,
+ord-0235,2025-09-13,smart phone,, 12000 
+ord-0236,14-03-2025,Speaker,north,0
+ord-0237,2025-08-05,,EAST,4500.50
+ord-0238,2025-12-07,  HEADPHONES ,East,"₹12,000"
+ord-0239,2025-01-01,Smartwatch,West,0
+ord-0240,Jan 5 2025,head phones,South,
+ord-0241,2025-05-07, LAPTOP ,East,"12,000"
+ord-0242,2025-06-02,Keyboard,Central, 12000 
+ord-0243,2025-11-18,keyboard ,EAST,N/A
+ord-0244,14-03-2025,Smartphone,south ,"12,000"
+ord-0245,2025-06-18,laptop, NORTH ,4500.50
+ord-0246,2025-05-22, LAPTOP ,East,
+ ORD-0247 ,2025-03-29,Keyboard,N/A,
+ord-0248,,Tablet,East,"12,000"
+ord-0249,2025-11-07,Smartwatch,,
+ord-0250,2025-04-12,Smartwatch,, 12000 
+ord-0251,2025-08-21,Laptop,,4500.50
+ord-0252,,head phones, west ,
+ord-0253,2025-07-27,Speaker,East,
+ord-0254,2025-04-10,head phones,,
+ord-0255,2025-08-02,  SPEAKER ,,4500.50
+ord-0256,2025/02/14,,Central,4500.50
+ord-0257,2025-05-15,laptop, NORTH ,
+ord-0258,2025-09-14,Mouse,West, 12000 
+ord-0259,2025-03-01,keyboard ,West,N/A
+ ORD-0260 ,14-03-2025,Speaker,,N/A
+ord-0261,2025-04-22,Smartphone,south , 12000 
+ord-0262,2025-03-15,,North,unknown
+ord-0263,2025-12-02,Keyboard,south ,
+ord-0264,14-03-2025,Mouse,South,
+ord-0265,2025-02-21,Smartwatch,,
+ord-0266,2025-04-13,Speaker,SOUTH,12000
+ord-0267,2025-12-11,smart phone,West,unknown
+ord-0268,14-03-2025,Tablet,south ,N/A
+ord-0269,2025-03-14,keyboard , NORTH ,0
+ord-0270,2025-03-27,Smartwatch,,0
+ord-0271,2025-05-03,Smartphone,,"₹12,000"
+ord-0272,,  KEYBOARD ,East,unknown
+ ORD-0273 ,2025-01-19,Mouse,north,N/A
+ord-0274,2025-07-09,Monitor, west ,4500.50
+ord-0275,2025-07-27,Monitor,North, 12000 
+ord-0276,Jan 5 2025,Printer, NORTH , 12000 
+ord-0277,2025-11-14,Monitor,East,
+ord-0278,2025-07-25,Smartwatch,south ,"₹12,000"
+ord-0279,2025-09-15,laptop,north,
+ord-0280,2025-01-05,smart phone,,0
+ord-0281,2025-10-20,Tablet,South,4500.50
+ord-0282,2025-04-12,Tablet,East,0
+ord-0283,2025-02-13,Headphones, west ,unknown
+ord-0284,2025-01-05,Printer,North,12000
+ord-0285,2025-07-30,keyboard ,NORTH,unknown
+ ORD-0286 ,2025-03-02,Monitor,south ,
+ord-0287,2025-11-15,Smartphone,EAST,12000
+ord-0288,2025-01-05,,West,12000
+ord-0289,2025-12-22,  SMARTPHONE ,EAST,
+ord-0290,2025-07-22, LAPTOP ,South,12000
+ord-0291,2025-07-27,head phones, west ,12000
+ord-0292,not available,Keyboard,north,4500.50
+ord-0293,2025-03-17,head phones,EAST,0
+ord-0294,2025-10-08,Printer,south ,0
+ord-0295,2025-06-22,, west ,N/A
+ord-0296,Jan 5 2025,Mouse, west ,N/A
+ord-0297,2025-01-02,Smartphone,north,
+ord-0298,2025-12-15,Keyboard,South,0
+ ORD-0299 ,2025-11-30,Laptop,North,N/A
+ord-0300,,head phones,West,0
+ord-0301,2025-11-21,Tablet,West,"12,000"
+ord-0302,2025-03-14, LAPTOP ,south ,0
+ord-0303,2025-01-29,Tablet,North,"₹12,000"
+ord-0304,,laptop,SOUTH,
+ord-0305,2025-08-09,Monitor,,
+ord-0306,2025-03-27,  LAPTOP ,West,4500.50
+ord-0307,2025-09-19,,Central,unknown
+ord-0308,Jan 5 2025,Smartwatch,North,12000
+ord-0309,2025-08-01,keyboard , west ,unknown
+ord-0310,2025-05-09,Smartphone, NORTH , 12000 
+ord-0311,2025-06-08, LAPTOP ,West,N/A
+ ORD-0312 ,Jan 5 2025,Keyboard,West, 12000 
+ord-0313,2025-07-08,Tablet,North,unknown
+ord-0314,2025-08-05,Monitor,South,"12,000"
+ord-0315,2025-08-24,Speaker,south ,
+ord-0316,Jan 5 2025,keyboard ,,"₹12,000"
+ord-0317,2025-01-23,keyboard ,Central,4500.50
+ord-0318,2025-05-14,Headphones, NORTH , 12000 
+ord-0319,2025-03-20,Laptop,North,4500.50
+ord-0320,,Printer,south ,
+ord-0321,2025-03-15,Smartwatch,North,12000
+ord-0322,2025-01-16,Tablet, west ,"₹12,000"
+ord-0323,2025-07-07,  SPEAKER ,CENTRAL,4500.50
+ord-0324,14-03-2025,keyboard ,South,unknown
+ ORD-0325 ,2025-12-20,Tablet,,
+ord-0326,2025-06-20,Monitor,Central, 12000 
+ord-0327,2025-04-25,,North,unknown
+ord-0328,,laptop,South,
+ord-0329,2025-10-17,Keyboard,Central,0
+ord-0330,2025-07-07,Monitor,North,N/A
+ord-0331,2025-10-18,,North,4500.50
+ord-0332,,Smartwatch,EAST,0
+ord-0333,2025-01-19,Mouse,East,unknown
+ord-0334,2025-04-12,laptop,,
+ord-0335,2025-08-13,Smartphone,South,4500.50
+ord-0336,,Tablet,West,0
+ord-0337,2025-07-20,,South,"₹12,000"
+ ORD-0338 ,2025-12-07,laptop,West,
+ord-0339,2025-03-01,head phones,north,
+ord-0340,not available,  LAPTOP ,West,unknown
+ord-0341,2025-12-03,keyboard ,South,"₹12,000"
+ord-0342,2025-05-05,Laptop, WEST ,"₹12,000"
+ord-0343,2025-09-07,laptop,Central,"₹12,000"
+ord-0344,not available,,West,"₹12,000"
+ord-0345,2025-12-14,Smartphone,,12000
+ord-0346,2025-12-28,Smartwatch,West,
+ord-0347,2025-02-12,,,
+ord-0348,2025/02/14,head phones,West,N/A
+ord-0349,2025-06-10,Smartphone,South,"₹12,000"
+ord-0350,2025-08-16,Speaker, NORTH , 12000 
+ ORD-0351 ,2025-05-25,Tablet,Central,"12,000"
+ord-0352,Jan 5 2025,Headphones,south , 12000 
+ord-0353,2025-01-21,Keyboard,West, 12000 
+ord-0354,2025-01-26,Mouse,, 12000 
+ord-0355,2025-06-19,head phones,,"₹12,000"
+ord-0356,not available,Speaker,north,
+ord-0357,2025-05-25,  MONITOR ,North,unknown
+ord-0358,2025-08-27,,North,4500.50
+ord-0359,2025-07-28,Printer,north,"₹12,000"
+ord-0360,2025-01-05,Headphones,South,"₹12,000"
+ord-0361,2025-02-12,,N/A,12000
+ord-0362,2025-09-08,keyboard ,West,
+ord-0363,2025-07-19,Headphones,West,"₹12,000"
+ ORD-0364 ,,smart phone,,
+ord-0365,2025-02-24,Keyboard,East,0
+ord-0366,2025-02-05,Tablet,north, 12000 
+ord-0367,2025-04-22,Printer,Central,unknown
+ord-0368,14-03-2025,head phones,South,0
+ord-0369,2025-11-10,head phones,East,12000
+ord-0370,2025-09-14,Laptop,South,"12,000"
+ord-0371,2025-02-03,Speaker,,N/A
+ord-0372,14-03-2025,keyboard ,,N/A
+ord-0373,2025-07-02,Speaker,East,12000
+ord-0374,2025-09-16,  SMART PHONE ,Central,N/A
+ord-0375,2025-02-26,Laptop, NORTH , 12000 
+ord-0376,2025-01-05,Printer,EAST, 12000 
+ ORD-0377 ,2025-09-20,laptop,North,4500.50
+ord-0378,2025-05-09,Tablet,South,"₹12,000"
+ord-0379,2025-07-20,Mouse,,"₹12,000"
+ord-0380,14-03-2025,Mouse,NORTH,
+ord-0381,2025-05-16,Mouse,EAST,unknown
+ord-0382,2025-11-25,, west ,12000
+ord-0383,2025-06-12,Speaker,Central,unknown
+ord-0384,,Smartwatch,,unknown
+ord-0385,2025-06-13,smart phone,North,N/A
+ord-0386,2025-04-05,keyboard ,North,"₹12,000"
+ord-0387,2025-03-08,Smartwatch,,
+ord-0388,Jan 5 2025,, NORTH ,
+ord-0389,2025-07-10,Smartphone,North,N/A
+ ORD-0390 ,2025-04-29,Tablet,,"₹12,000"
+ord-0391,2025-05-09,  HEAD PHONES ,Central,
+ord-0392,05/01/2025,,East,
+ord-0393,2025-01-03,Headphones,,"12,000"
+ord-0394,2025-08-25,, west ,unknown
+ord-0395,2025-01-09,Keyboard,South,"12,000"
+ord-0396,Jan 5 2025,Printer,North,0
+ord-0397,2025-05-09,Keyboard, NORTH , 12000 
+ord-0398,2025-06-19,Speaker,Central,"₹12,000"
+ord-0399,2025-05-16,keyboard ,EAST,"12,000"
+ord-0400,05/01/2025,Mouse,south ,4500.50
+ord-0401,2025-03-23,,, 12000 
+ord-0402,2025-05-15,Tablet,EAST,"₹12,000"
+ ORD-0403 ,2025-01-12,,north,N/A
+ord-0404,2025/02/14,Tablet,West,N/A
+ord-0405,2025-09-07,Headphones,EAST,12000
+ord-0406,2025-07-13,Printer,North,12000
+ord-0407,2025-05-14,Monitor,South,unknown
+ord-0408,2025-01-05,  KEYBOARD  ,EAST,0
+ord-0409,2025-06-13,Mouse,, 12000 
+ord-0410,2025-04-30,Keyboard,EAST,"₹12,000"
+ord-0411,2025-04-08,head phones,Central,
+ord-0412,05/01/2025,Speaker,EAST,
+ord-0413,2025-12-01,head phones,West,"12,000"
+ord-0414,2025-11-24,laptop,,12000
+ord-0415,2025-05-24,Headphones,,12000
+ ORD-0416 ,,Printer,south ,unknown
+ord-0417,2025-05-11,,north,4500.50
+ord-0418,2025-04-04,laptop,SOUTH,0
+ord-0419,2025-08-19,smart phone,,4500.50
+ord-0420,,,East, 12000 
+ord-0421,2025-08-28,,south ,12000
+ord-0422,2025-11-24,Headphones,Central,N/A
+ord-0423,2025-04-09,smart phone,,4500.50
+ord-0424,14-03-2025,Keyboard,EAST,12000
+ord-0425,2025-02-22,  UNKNOWN , west ,
+ord-0426,2025-06-30,Keyboard, NORTH ,N/A
+ord-0427,2025-01-21,laptop,East,N/A
+ord-0428,Jan 5 2025,Headphones,EAST,
+ ORD-0429 ,2025-05-07,Smartphone,Central,"12,000"
+ord-0430,2025-09-15,Laptop,Central, 12000 
+ord-0431,2025-03-27,Smartphone,Central,0
+ord-0432,05/01/2025,laptop,Central,"₹12,000"
+ord-0433,2025-12-05,Smartwatch,,unknown
+ord-0434,2025-09-27,Tablet,south ,unknown
+ord-0435,2025-05-14,keyboard ,North,4500.50
+ord-0436,,Monitor,West,N/A
+ord-0437,2025-12-15,Tablet, WEST ,12000
+ord-0438,2025-03-11,Monitor,West,
+ord-0439,2025-11-18,Speaker,Central,"12,000"
+ord-0440,,Printer,south ,
+ord-0441,2025-08-04,Smartphone,South,"₹12,000"
+ ORD-0442 ,2025-07-01,  UNKNOWN ,, 12000 
+ord-0443,2025-02-13,Mouse,East,
+ord-0444,2025-01-05,Printer, west ,4500.50
+ord-0445,2025-10-17,head phones,,
+ord-0446,2025-04-07,,north,"₹12,000"
+ord-0447,2025-07-18,Monitor, west ,4500.50
+ord-0448,05/01/2025,Smartwatch,north,4500.50
+ord-0449,2025-11-06,, west , 12000 
+ord-0450,2025-04-27,Mouse, west ,"12,000"
+ord-0451,2025-10-07,,West,12000
+ord-0452,14-03-2025,Laptop,Central,"₹12,000"
+ord-0453,2025-02-04,laptop,south ,0
+ord-0454,2025-04-08,Smartwatch,Central,0
+ ORD-0455 ,2025-08-31,keyboard ,North,N/A
+ord-0456,2025/02/14,Headphones,NORTH,
+ord-0457,2025-02-23,Laptop,South, 12000 
+ord-0458,2025-05-13,,North,N/A
+ord-0459,2025-05-17,  SMART PHONE ,North,0
+ord-0460,14-03-2025,,North,
+ord-0461,2025-05-15,Laptop,Central,
+ord-0462,2025-08-23,Mouse,North,
+ord-0463,2025-02-05,keyboard ,,4500.50
+ord-0464,14-03-2025,laptop, west ,unknown
+ord-0465,2025-11-06,,Central,0
+ord-0466,2025-09-15,laptop,West, 12000 
+ord-0467,2025-05-01,,West,"₹12,000"
+ ORD-0468 ,05/01/2025,Laptop, west ,"12,000"
+ord-0469,2025-05-12,keyboard , west ,0
+ord-0470,2025-03-02,Smartwatch, west ,
+ord-0471,2025-11-12,keyboard ,,"₹12,000"
+ord-0472,,Speaker,Central,"₹12,000"
+ord-0473,2025-10-28,Keyboard,,"₹12,000"
+ord-0474,2025-09-14,Laptop,north,"12,000"
+ord-0475,2025-01-06,keyboard ,NORTH,unknown
+ord-0476,not available,  KEYBOARD ,North, 12000 
+ord-0477,2025-01-20, LAPTOP ,North, 12000 
+ord-0478,2025-08-03,Printer,East,
+ord-0479,2025-06-12,Mouse,south ,"12,000"
+ord-0480,,keyboard , west ,N/A
+ ORD-0481 ,2025-03-16,keyboard ,north,unknown
+ord-0482,2025-07-05,head phones,East,N/A
+ord-0483,2025-06-22,Laptop,West,
+ord-0484,Jan 5 2025,laptop,Central,
+ord-0485,2025-12-04,Keyboard,Central,"12,000"
+ord-0486,2025-11-15,Mouse, NORTH ,unknown
+ord-0487,2025-05-30,Smartwatch, west , 12000 
+ord-0488,Jan 5 2025,Smartwatch,North,
+ord-0489,2025-08-17,Tablet, NORTH ,unknown
+ord-0490,2025-03-19,Smartphone,,unknown
+ord-0491,2025-06-02,, NORTH ,N/A
+ord-0492,2025/02/14,, NORTH ,"₹12,000"
+ord-0493,2025-10-31,  LAPTOP ,,
+ ORD-0494 ,2025-12-13,Monitor,SOUTH,0
+ord-0495,2025-05-26,head phones,West,"₹12,000"
+ord-0496,14-03-2025,Mouse,south ,12000
+ord-0497,2025-11-30,keyboard ,East,unknown
+ord-0498,2025-03-31,Headphones,south ,
+ord-0499,2025-06-15,Laptop,,
+ord-0500,2025-01-05,Laptop,North,0
